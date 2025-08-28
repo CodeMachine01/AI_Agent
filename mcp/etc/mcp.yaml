@@ -1,0 +1,9 @@
+Name: mcp.rpc
+ListenOn: 0.0.0.0:8066
+Etcd:
+  Hosts:
+  - 127.0.0.1:2379
+  Key: mcp.rpc
+
+# UniPDF商业版许可证密钥
+UniPDFLicense: "dd4365b737e2b56354c9d5c021c82807c8ea06c81cf692175f58071028d50cb3"
